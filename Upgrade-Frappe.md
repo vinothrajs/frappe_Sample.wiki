@@ -1,0 +1,1 @@
+https://discuss.frappe.io/t/seeking-assistance-for-erpnext-v14-to-v15-upgrade/111820/2
